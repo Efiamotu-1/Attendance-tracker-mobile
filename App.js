@@ -783,7 +783,7 @@ function MainApp({ user, onSignOut }) {
             </View>
 
             {/* Check if all stats are zero (new user) */}
-            {totalCourses === 0 && totalReports === 0 && atRisk === 0 ? (
+            {!loading && totalCourses === 0 && totalReports === 0 && atRisk === 0 ? (
               <GettingStartedTips onNavigateToCourses={() => setActiveTab("courses")} />
             ) : (
               <>

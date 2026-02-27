@@ -175,7 +175,7 @@ export default function DashboardScreen() {
         </View>
 
         {/* Check if all stats are zero (new user) */}
-        {totalCourses === 0 && totalReports === 0 && coursesAtRisk === 0 ? (
+        {!loading && totalCourses === 0 && totalReports === 0 && coursesAtRisk === 0 ? (
           <GettingStartedTips />
         ) : (
           <>
